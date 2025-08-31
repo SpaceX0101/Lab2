@@ -51,7 +51,7 @@ public class Course {
 		if(id == null || id.length() < 3 || !id.matches("[A-Za-z0-9]+")) {
 			throw new IllegalArgumentException("ID must have at least 3 characters and contain only letters or digits");
 		}
-		this.id = id;
+		this.id = id; 
 	}
 
 	public String getTitle() {
